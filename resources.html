@@ -16,6 +16,7 @@
           <li><a href="index.html">Home</a></li>
           <li><a href="resources.html">Resources</a></li>
           <li><a href="blog.html">Blog</a></li>
+          <li><a href="quotes.html">Daily Motivation</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>
@@ -72,6 +73,65 @@
           </div>
         </div>
       </div>
+
+      <section class="mood-tracker">
+        <div class="container">
+          <h2>Daily Mood Tracker</h2>
+          <p>
+            Track your mood daily to identify patterns and improve
+            self-awareness
+          </p>
+
+          <div class="mood-tracker-container">
+            <div class="mood-selector">
+              <h3>How are you feeling today?</h3>
+              <div class="mood-options">
+                <button class="mood-option" data-mood="excited" data-score="5">
+                  😄 Excited
+                </button>
+                <button class="mood-option" data-mood="happy" data-score="4">
+                  😊 Happy
+                </button>
+                <button class="mood-option" data-mood="neutral" data-score="3">
+                  🙂 Neutral
+                </button>
+                <button class="mood-option" data-mood="sad" data-score="2">
+                  😔 Sad
+                </button>
+                <button class="mood-option" data-mood="anxious" data-score="1">
+                  😰 Anxious
+                </button>
+              </div>
+            </div>
+
+            <div class="mood-history">
+              <h3>Your Mood History</h3>
+              <div class="mood-calendar" id="moodCalendar">
+                <!-- Mood entries will appear here -->
+              </div>
+              <div class="mood-stats">
+                <div class="stat-card">
+                  <h4>Average Mood</h4>
+                  <span id="averageMood">-</span>
+                </div>
+                <div class="stat-card">
+                  <h4>Entries This Week</h4>
+                  <span id="weeklyEntries">0</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mood-notes">
+            <h3>Add Notes (Optional)</h3>
+            <textarea
+              id="moodNotes"
+              placeholder="What's influencing your mood today? Any thoughts you'd like to remember..."
+            ></textarea>
+            <button id="saveMood" class="cta-button">Save Today's Mood</button>
+          </div>
+        </div>
+      </section>
     </section>
   </body>
 </html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daily Motivation | MindSpace</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <a href="index.html">MindSpace</a>
+        </div>
+        <ul class="nav-menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="quotes.html">Daily Motivation</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <section class="quotes-hero">
+      <div class="container">
+        <h1>Daily Motivation</h1>
+        <p>Your daily dose of inspiration and positive energy</p>
+      </div>
+    </section>
+
+    <section class="quotes-content">
+      <div class="container">
+        <!-- Main Quote Display -->
+        <div class="main-quote-container">
+          <div class="quote-card featured-quote">
+            <div class="quote-text" id="currentQuote">
+              "The only way to do great work is to love what you do."
+            </div>
+            <div class="quote-author" id="currentAuthor">- Steve Jobs</div>
+          </div>
+          <div class="quote-controls">
+            <button id="newQuote" class="quote-btn">New Quote</button>
+            <button id="autoPlay" class="quote-btn">Auto Play: ON</button>
+            <button id="saveQuote" class="quote-btn">Save Quote</button>
+          </div>
+        </div>
+
+        <!-- Quote Categories -->
+        <div class="quote-categories">
+          <h3>Browse by Category</h3>
+          <div class="category-buttons">
+            <button class="category-btn active" data-category="all">
+              All Quotes
+            </button>
+            <button class="category-btn" data-category="motivation">
+              Motivation
+            </button>
+            <button class="category-btn" data-category="positivity">
+              Positivity
+            </button>
+            <button class="category-btn" data-category="perseverance">
+              Perseverance
+            </button>
+            <button class="category-btn" data-category="mindfulness">
+              Mindfulness
+            </button>
+          </div>
+        </div>
+
+        <!-- Saved Quotes -->
+        <div class="saved-quotes">
+          <h3>Your Saved Quotes</h3>
+          <div class="saved-quotes-list" id="savedQuotesList">
+            <!-- Saved quotes will appear here -->
+          </div>
+        </div>
+
+        <!-- Quick Motivation Cards -->
+        <div class="motivation-cards">
+          <h3>Quick Pick-Me-Ups</h3>
+          <div class="cards-grid">
+            <div class="motivation-card">
+              <h4>💪 Strength</h4>
+              <p>"You are stronger than you think."</p>
+            </div>
+            <div class="motivation-card">
+              <h4>🌟 Growth</h4>
+              <p>"Every day is a new opportunity to grow."</p>
+            </div>
+            <div class="motivation-card">
+              <h4>🕊️ Peace</h4>
+              <p>"Breathe. It's just a bad day, not a bad life."</p>
+            </div>
+            <div class="motivation-card">
+              <h4>🚀 Progress</h4>
+              <p>"Small steps still move you forward."</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="assets/js/quotes.js"></script>
+  </body>
+</html>
